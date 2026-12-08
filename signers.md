@@ -4,6 +4,7 @@
 - [Anisota](https://anisota.net/): atproto
 - [Cecil](https://cecil.app/): .md, .yaml
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
+- [Desk](https://desk.ouroboros.bot/): .md, .yaml, .base, git, mcp
 - [Doto](https://github.com/trevortomesh/doto): .doto
 - [EmptyOS](https://emptyos.com/): .html, .sqlite, git, mcp
 - [GitKB](https://gitkb.com/): .md, .yaml, mcp
