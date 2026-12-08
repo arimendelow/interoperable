@@ -2,8 +2,10 @@
 
 - [AgentsORG](https://agents.org.in/): .yaml
 - [Anisota](https://anisota.net/): atproto
+- [any](https://any.org/): any-sync
 - [Cecil](https://cecil.app/): .md, .yaml
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
+- [Desk](https://desk.ouroboros.bot/): .md, .yaml, .base, git, mcp
 - [Doto](https://github.com/trevortomesh/doto): .doto
 - [EmptyOS](https://emptyos.com/): .html, .sqlite, git, mcp
 - [GitKB](https://gitkb.com/): .md, .yaml, mcp
@@ -28,6 +30,7 @@
 - [OpenMachine](https://openmachine.app/): .md
 - [OpenWhispr](https://openwhispr.com/): .md, .sqlite
 - [Openza Tasks](https://openza.org/tasks/): .sqlite
+- [Ouro MD](https://ouroboros.bot/ouro-md/): .md, mcp
 - [Ouroboros](https://github.com/ourostack/ouroboros): .md, .sqlite, .json, .jsonl, git, mcp, acp
 - [outl](https://outl.app/): .md
 - [Plaintask](https://plaintask.app/): .md, mcp
@@ -37,9 +40,11 @@
 - [SilverBullet](https://silverbullet.md/): .md
 - [specgit](https://specgit.com/): .md, .canvas, .base, git
 - [Suzuri](https://suzuri.ai/): .md, .qmd, .ipynb, .typ, .tex, .bib, .yaml, git, acp, mcp
+- [Treeline](https://treeline.world/): atproto, .gpx
 - [v2](https://v2editor.com/): .md, git
 - [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
 - [Voice Inbox](https://voiceinbox.com/): .md, git
 - [VT Code](https://github.com/vinhnx/vtcode): .md, .toml, .json, .jsonl, git, mcp, acp
 - [Writer Computer](https://writer.computer/): .md
 - [Yap](https://yap.tools/): mcp
+- [Zeku](https://zeku.dev/): .md, .mdx, .json, .yaml, git
